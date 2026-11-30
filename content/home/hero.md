@@ -34,7 +34,9 @@ advanced:
 
 ###### PUEDE COMPAR MIS LIBROS EN AMAZON Y LIBRERÍAS.  [IR A MIS LIBROS](https://nomenclaturaquimica.com/contact/)
 
-**Desde el 1 hasta el 4 nov.  GRATIS ebook Nomenclatura de Química Inorgánica  en Amazon**
+*Desde el 1 hasta el 4 dic.  GRATIS ebook Nomenclatura de Química Inorgánica  en Amazon*
+
+«¿Te ha gustado el libro? Si es así, me haría mucha ilusión que compartieras tu opinión en Amazon».
 
 <!-- Banner de cookies -->
 

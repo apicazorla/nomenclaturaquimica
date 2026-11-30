@@ -38,6 +38,10 @@ advanced:
 
 **«¿Te ha gustado el libro? Si es así, me gustaría que compartieras tu opinión en Amazon».**
 
+<span style="color:blue">**Del 1al 5 dic.  GRATIS ebook Nomenclatura de Química Inorgánica  en Amazon** 
+
+<span style="color:blue">**«¿Te ha gustado el libro? Si es así, me gustaría que compartieras tu opinión en Amazon».** 
+
 <!-- Banner de cookies -->
 
 <div id="cookie-banner" style="position:fixed; bottom:0; background:#f1f1f1; padding:20px; width:100%; display:none;">
